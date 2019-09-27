@@ -11,17 +11,13 @@
 
    Change home.page.html to below or you an create a new component, change .html file as below and change app-routing.module.ts to have first page show the new component:
 
-<ion-content>
-<app-demo-aquarium></app-demo-aquarium> 
-</ion-content>
+   `<ion-content><app-demo-aquarium></app-demo-aquarium></ion-content>`
 
 4. create a button to call the dynamic survey
 
    At demo-aquarium.component.html, add below to ion-toolbar
 
-    <ion-buttons slot="end">
-        <ion-button href="/survey/dynamicsurvey">Start Survey</ion-button> 
-    </ion-buttons>  
+    ` <ion-buttons slot="end"><ion-button href="/survey/dynamicsurvey">Start Survey</ion-button></ion-buttons>`
 
 5. How can you create your own survey
 
