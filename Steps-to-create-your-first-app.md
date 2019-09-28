@@ -1,4 +1,4 @@
-1. **Create a new branch for your app.  **
+1. **Create a new branch for your app.**
 
    Follow this link to create a new branch: 
    https://guides.github.com/activities/hello-world/
