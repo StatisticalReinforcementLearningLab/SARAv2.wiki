@@ -19,7 +19,9 @@ Change home.page.html to below or you an create a new component, change .html fi
 
 4. '''create a button to call the dynamic survey.''' At demo-aquarium.component.html, add below to ion-toolbar
 
-    <ion-buttons slot="end"><ion-button href="/survey/dynamicsurvey">Start Survey</ion-button></ion-buttons>
+    <ion-buttons slot="end"><ion-button href="/survey/dynamicsurvey">
+        Start Survey
+     </ion-button></ion-buttons>
 
 5. '''How can you create your own survey'''
 :i. create json file to put in folder '''/assets/data''', refer to the format of '''alex_survey.json'''.
