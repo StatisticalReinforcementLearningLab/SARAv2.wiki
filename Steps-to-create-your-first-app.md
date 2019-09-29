@@ -4,8 +4,9 @@
 
 
 2. **Go to our repository page on github**: 
-> https://github.com/mashfiqui-rabbi/SARAv2. 
-Click on "Pull Request" button in the repo header following the reference on step 1 to pull our code in your own laptop or desktop; or you can github command or use sourcetree (https://www.sourcetreeapp.com/) to pull our code.
+   > https://github.com/mashfiqui-rabbi/SARAv2. 
+
+   Click on "Pull Request" button in the repo header following the reference on step 1 to pull our code in your own laptop or desktop; or you can github command or use sourcetree (https://www.sourcetreeapp.com/) to pull our code.
 
 3. **Create a first page to display Aquarium**:
 
