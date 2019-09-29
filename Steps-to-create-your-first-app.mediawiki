@@ -5,7 +5,7 @@ Click on "Pull Request" button in the repo header to pull our code in your own l
 
 <br/>
 
-2. '''Create a new branch for your app.''' Follow this link to create a new branch. If you want to create your private copy of our project, please fork our repo. However, it would be great if you can contribute to our code base; this will remove bugs and make the code more useful to you or others. Nonetheless, we strongly advise not to commit your proprietary code in our codebase. Our code base is entirely open-source.  
+2. '''Create a new branch or fork our code.''' Follow this link to create a new branch. If you want to create your private copy of our project, please fork our repo. However, it would be great if you can contribute to our code base; this will remove bugs and make the code more useful to you or others. Nonetheless, we strongly advise not to commit your proprietary code in our codebase. Our code base is entirely open-source.  
    https://guides.github.com/activities/hello-world/
 <br/>
 
