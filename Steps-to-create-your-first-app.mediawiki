@@ -21,7 +21,7 @@ Change home.page.html to below or you an create a new component, change .html fi
 
     <ion-buttons slot="end"><ion-button href="/survey/dynamicsurvey">
         Start Survey
-     </ion-button></ion-buttons>
+    </ion-button></ion-buttons>
 
 <br/>
 5. '''How can you create your own survey'''
