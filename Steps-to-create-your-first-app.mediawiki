@@ -10,7 +10,7 @@ Click on "Pull Request" button in the repo header following the reference on ste
 
 <br/>
 
-3. **Create a first page to display Aquarium**:
+3. '''Create a first page to display Aquarium''':
 
    Change home.page.html to below or you an create a new component, change .html file as below and change app-routing.module.ts to have first page show the new component:
 
