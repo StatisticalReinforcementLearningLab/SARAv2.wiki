@@ -35,3 +35,8 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
 
 ## **Connection codes**
 - 
+
+
+## Quick links:
+- [How to run the app](https://github.com/StatisticalReinforcementLearningLab/SARAv2#how-to-run-this-code)
+- 
