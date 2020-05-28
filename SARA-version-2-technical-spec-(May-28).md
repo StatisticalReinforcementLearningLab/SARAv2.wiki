@@ -27,7 +27,7 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
         - Collection pages: The following views contain lists of unlocked reinforcements
             - [Unlocked memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-memes)
             - [Unlocked altruistic messages](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-altuistic-messages)
-            - [Unlocked inspirational quotes]() 
+            - Unlocked inspirational quotes
 
 - [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/user)
 - Notification codes (todo)
