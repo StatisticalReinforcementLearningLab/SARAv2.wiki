@@ -21,8 +21,13 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
     - [Money](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/award-money)
     - [Memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/award-memes)
     - [Altruistic message](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/award-altruism)
-    - Life-insights: Needs work.
-
+    - [Life-insights](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/life-insights): Needs work.
+    - **Other pages**
+        - [Info page](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/info-page) contains details how to earn incentives
+        - Collection pages: The following views contain lists of unlocked reinforcements
+            - [Unlocked memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-memes)
+            - [Unlocked altruistic messages](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-altuistic-messages)
+            - [Unlocked inspirational quotes]() 
 
 - [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/user)
 - Notification codes (todo)
