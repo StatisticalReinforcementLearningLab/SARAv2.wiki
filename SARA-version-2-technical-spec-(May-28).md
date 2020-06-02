@@ -30,7 +30,7 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
             - Unlocked inspirational quotes
 
 - [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/user)
-- Notification codes (todo)
+- [Notification codes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/copy_these_files) 
 
 
 ## **Connection codes**
