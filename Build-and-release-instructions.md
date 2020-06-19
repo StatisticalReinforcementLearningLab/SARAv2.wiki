@@ -19,7 +19,7 @@
 - Make sure you update the server address.
 - Select `OneSignalNotificationServiceExtension` > Info. Right click to add a row. Add `App Transport Security Settings` and under it add `Allow Arbitrary Loads` and set it to `YES` from `NO.` 
 - Issue the following command and prepare 
-> `SENTRY_SKIP_AUTO_RELEASE=true ionic cordova build android --prod --release --source-map`<br><br>
+> `SENTRY_SKIP_AUTO_RELEASE=true ionic cordova prepare ios --prod --release --source-map`<br><br>
 - Issue the following commands to remove unwanted platforms from Sentry
 > cd platforms/ios/SARA/Plugins/sentry-cordova/Sentry.framework<br>
 > lipo -info Sentry<br>
