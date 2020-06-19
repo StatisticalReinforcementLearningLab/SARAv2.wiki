@@ -8,6 +8,7 @@
 > `~/Library/Android/sdk/build-tools/29.0.2/zipalign -v 4  ./platforms/android/app/build/outputs/apk/release/app-release-unsigned.apk sarav3.apk`<br><br>
 > `rm sara-release.apk`<br><br>
 > `~/Library/Android/sdk/build-tools/29.0.2/apksigner sign --ks my-release-key.keystore --out ./sara-release.apk ./sarav3.apk`<br><br>
+
 <br><br>
 
 
