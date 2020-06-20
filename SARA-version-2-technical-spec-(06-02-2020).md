@@ -1,7 +1,7 @@
-SARA v2 is a modularized app which contains a number of different modules to complete a survey, provide incentives, and save data on the cloud. 
+SARA v2 is a highly modularized app and it contains separate modules to complete a survey, provide incentives, and save data on the cloud. 
 
 
-_One current limitation of SARA v2 is that the modules are connected in an unthoughtful way; e.g., functions for providing incentives are directly called from the survey module. This is problematic since it merges the application-specific logic (e.g., how CHOP wants the surveys and incentives to be linked) with the SARA codebase itself._
+_A current limitation of SARA v2 is that the modules are connected in an unthoughtful way; e.g., functions for providing incentives are directly called from the survey module. This is problematic since it merges the application-specific logic (e.g., how CHOP wants to link the surveys and incentives) with the SARA codebase itself._
 
 **May 28**: the latest version of the code is at [AdaptsBranchV3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3)
 
