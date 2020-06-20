@@ -13,7 +13,7 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
     - [Dynamic survey](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/survey/dynamic-survey): This component renders a JSON file as a survey
 
 - [Incentive module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive)
-    - [Levels](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium) (This code is built on [Phase 2](https://phaser.io/examples/v2))
+    - [Levels](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium) (This code is built on [Phaser 2 game engine](https://phaser.io/examples/v2))
         - [FishBowl1](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/FishBowlL1), [FishBowl2](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/FishBowlL2)
         - [SeaLevelL3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/SeaLevelL3), [SeaLevelL4](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/SeaLevelL4)
         - [TundraLevelL5](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/TundraLevelL5), [TundraLevelL51](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/aquarium/levels/TundraLevelL51)
