@@ -5,8 +5,8 @@ Current limitations:
 1. Both server-side and phone codes were initially written to maximize modularity. While maximum modularity is a core principle for large code bases. However, the modules must interact at some point, and some states of the app must be managed (especially on the phone code). We are yet to converge on a good plan for micro-service communication and state management. 
 2. The code has to be commented, and we need better test coverage to protect against accidental code changes.
 
-**Oct 16, 2022**: Latest version of the code is at [main](https://github.com/StatisticalReinforcementLearningLab/SARAv2)
-**May 28, 2020**: Latest version of the CHOP deployment of the code is at [AdaptsBranchV3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3)
+- **Oct 16, 2022**: Latest version of the code is at [main](https://github.com/StatisticalReinforcementLearningLab/SARAv2)
+- **May 28, 2020**: Latest version of the CHOP deployment of the code is at [AdaptsBranchV3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3)
 
 
 ## Modules
