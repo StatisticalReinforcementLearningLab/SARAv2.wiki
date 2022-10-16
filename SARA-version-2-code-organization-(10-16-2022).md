@@ -1,11 +1,13 @@
 SARA v2 code is divided into two parts: (1) [phone code](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code) and (2) [server side code](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/server_side_codes). As the name implies, the phone code is for the phone. The phone code is largely written in ionic 5--a cross-platform language that is deployable on both Android and iPhones without extensive platform-specific changes. The server-side code is written in python. The server side code is broadly categorized into two categories: (i) micro-services written in flask and docker, which act as API endpoints for the phone app to grab information from the server (ii) cron jobs that periodically run tasks, for example parsing survey data. 
 
+Current limitations:
 
-is a highly modularized app and it contains separate modules to complete a survey, provide incentives, and save data on the cloud. 
+1. Both server-side and phone codes were initially written to maximize modularity. While maximum modularity is a core principle for large code bases. However, the modules must interact at some point, and some states of the app must be managed (especially on the phone code). We are yet to converge on a good plan for micro-service communication and state management. 
+2. The code has to be commented, and we need better test coverage to protect against accidental code changes.
 
-_A current limitation of SARA v2 is that the modules are connected in an unthoughtful way; e.g., functions for providing incentives are directly called from the survey module. This is problematic since it merges the application-specific logic (e.g., how CHOP wants to link the surveys and incentives) with the SARA codebase itself._
+**Oct 16, 2022**: Latest version of the code is at [main](https://github.com/StatisticalReinforcementLearningLab/SARAv2)
+**May 28, 2020**: Latest version of the CHOP deployment of the code is at [AdaptsBranchV3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3)
 
-**May 28**: the latest version of the code is at [AdaptsBranchV3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3)
 
 ## Modules
 - [Survey module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/survey): 
