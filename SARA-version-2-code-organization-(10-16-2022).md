@@ -3,7 +3,7 @@ SARA v2 code is divided into two parts: (1) [phone code](https://github.com/Stat
 
 #### **Current limitations**
 
-1. Both server-side and phone codes were initially written to maximize modularity. While maximum modularity is a core principle for large code bases. However, the modules must interact at some point, and some states of the app must be managed (especially on the phone code). We are yet to converge on a good plan for micro-service communication and state management. 
+1. Both server-side and phone codes were initially written to maximize modularity. Maximum modularity is a core principle for large code bases. However, the modules must interact at some point, and some states of the app must be managed (especially on the phone code). We are yet to converge on a good plan for micro-service communication and state management. 
 2. The code has to be commented, and we need better test coverage to protect against accidental code changes.
 
 #### **Latest code**
