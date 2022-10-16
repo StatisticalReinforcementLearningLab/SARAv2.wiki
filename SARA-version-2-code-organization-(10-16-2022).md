@@ -1,5 +1,7 @@
-SARA v2 is a highly modularized app and it contains separate modules to complete a survey, provide incentives, and save data on the cloud. 
+SARA v2 code is divided into two parts: (1) phone codes and (2) server-side codes. As the name implies, the phone code is for the phone. The phone code is largely written in ionic 5--a cross-platform language that is deployable on both Android and iPhones without extensive platform-specific coding. The server-side code is written in python. The server side code is broadly categorized into two categories: (i) micro-services written in flask and docker, which act as API endpoints for the phone app to grab information from the server (ii) cron jobs that periodically run tasks, for example parsing survey data. 
 
+
+is a highly modularized app and it contains separate modules to complete a survey, provide incentives, and save data on the cloud. 
 
 _A current limitation of SARA v2 is that the modules are connected in an unthoughtful way; e.g., functions for providing incentives are directly called from the survey module. This is problematic since it merges the application-specific logic (e.g., how CHOP wants to link the surveys and incentives) with the SARA codebase itself._
 
