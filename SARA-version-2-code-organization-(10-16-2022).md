@@ -12,7 +12,10 @@ SARA v2 code is divided into two parts: (1) [phone code](https://github.com/Stat
 
 
 ## Modules
-- [Survey module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/survey): 
+### Phone code modules
+The [phone code](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code) uses angular modules, components and services to modularize the code. The data upload functionality is currently supported for AWS S3 and HTTP post messages to flask endpoints.
+
+- [Survey module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey): 
 The goal of this module is to create a survey. A step-by-step guide to creating a survey is linked [here](https://github.com/StatisticalReinforcementLearningLab/SARAv2/blob/AdaptsBranchV3/src/app/survey/README.md).
     - Example 1: [AYA survey for ADAPTS](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/survey/aya-sample-survey)
     - Example 2: [Caregiver survey for ADAPTS](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/survey/sample-survey)
