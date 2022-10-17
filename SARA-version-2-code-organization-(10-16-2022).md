@@ -51,5 +51,4 @@ See the docs in the [readme](https://github.com/StatisticalReinforcementLearning
 - Use Kubernates to put all the micro-services together.
 
 ## Quick links:
-- [How to run the app](https://github.com/StatisticalReinforcementLearningLab/SARAv2#how-to-run-this-code)
-- 
+- [How to run the phone app](https://github.com/StatisticalReinforcementLearningLab/SARAv2#how-to-run-this-code)
