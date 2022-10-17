@@ -21,7 +21,7 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
     - Example 2: [Caregiver survey for ADAPTS](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/sample-survey)
     - [Dynamic survey](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/dynamic-survey): This component renders a JSON file as a survey
 
-- [Incentive module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive)
+- [Incentive module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive) This module contains several sub-modules to create the aquariums, memes, altruistic messages, money, life-insights, etc. "Other pages" section aggregates the incentives presented.
     - [Levels](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/aquarium) (This code is built on [Phaser 2 game engine](https://phaser.io/examples/v2))
         - [FishBowl1](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/aquarium/levels/FishBowlL1), [FishBowl2](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/aquarium/levels/FishBowlL2)
         - [SeaLevelL3](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/aquarium/levels/SeaLevelL3), [SeaLevelL4](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/aquarium/levels/SeaLevelL4)
@@ -32,14 +32,14 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
     - [Altruistic message](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/award-altruism)
     - [Life-insights](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/life-insights): Needs work.
     - **Other pages**
-        - [Info page](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/info-page) contains details how to earn incentives
+        - [Info page](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/info-page) contains details how to earn incentives
         - **Collection pages**: The following views contain lists of unlocked reinforcements
-            - [Unlocked memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-memes)
-            - [Unlocked altruistic messages](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/incentive/unlocked-altuistic-messages)
+            - [Unlocked memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/unlocked-memes)
+            - [Unlocked altruistic messages](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/unlocked-altuistic-messages)
             - Unlocked inspirational quotes
 
-- [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/src/app/user)
-- [Notification codes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/AdaptsBranchV3/copy_these_files) 
+- [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/user)
+- [Notification codes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/copy_these_files) 
 
 
 ## **Connection codes**
