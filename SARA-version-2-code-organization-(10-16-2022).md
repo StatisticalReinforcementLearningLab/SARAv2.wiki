@@ -47,8 +47,8 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
 
 ### Server-side codes
 See the docs in the [readme](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/server_side_codes) to see how the different pieces of the server side codes.
-#### Todo:
-- Use Kubernates to put all the micro-services together.
+#### Kubernates
+- Todo: Use Kubernates to put all the micro-services together.
 
 ## Quick links:
 - [How to run the phone app](https://github.com/StatisticalReinforcementLearningLab/SARAv2#how-to-run-this-code)
