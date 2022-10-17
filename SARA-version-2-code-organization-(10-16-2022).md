@@ -42,12 +42,12 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
 - [Notification codes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/copy_these_files) 
 
 
-### **Connection codes**
+#### **Connection codes**
 - Todo: add `ngrx` for state management. That should handle most of the connection issues. 
 
-## Server-side codes
+### Server-side codes
 See the docs in the [readme](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/server_side_codes) to see how the different pieces of the server side codes.
-### Todo:
+#### Todo:
 - Use Kubernates to put all the micro-services together.
 
 ## Quick links:
