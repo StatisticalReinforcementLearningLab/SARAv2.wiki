@@ -17,7 +17,7 @@ The [phone code](https://github.com/StatisticalReinforcementLearningLab/SARAv2/t
 
 - [Survey module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey): 
 The goal of this module is to create a survey. A step-by-step guide to creating a survey is linked [here](https://github.com/StatisticalReinforcementLearningLab/SARAv2/blob/master/phone_code/src/app/survey/README.md).
-    - Example 1: [AYA survey for ADAPTS]. This survey renders this [JSON-fromatteed question set](https://github.com/StatisticalReinforcementLearningLab/SARAv2/blob/master/phone_code/src/assets/data/alex_survey_aya.json) (https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/aya-sample-survey)
+    - Example 1: [AYA survey for ADAPTS](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/aya-sample-survey). This survey renders this [JSON-fromatteed question set](https://github.com/StatisticalReinforcementLearningLab/SARAv2/blob/master/phone_code/src/assets/data/alex_survey_aya.json) 
     - Example 2: [Caregiver survey for ADAPTS](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/sample-survey)
     - [Dynamic survey](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/survey/dynamic-survey): This component renders a JSON file as a survey
 
