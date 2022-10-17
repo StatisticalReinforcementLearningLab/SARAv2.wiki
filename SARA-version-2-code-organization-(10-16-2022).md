@@ -36,9 +36,9 @@ The goal of this module is to create a survey. A step-by-step guide to creating 
         - **Collection pages**: The following views contain lists of unlocked reinforcements
             - [Unlocked memes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/unlocked-memes)
             - [Unlocked altruistic messages](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/unlocked-altuistic-messages)
-            - Unlocked inspirational quotes
+            - [Unlocked inspirational quotes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/incentive/unlocked-inspirational-quotes)
 
-- [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/user)
+- [User profile module](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/src/app/user) Handles user login and keeps user-specific information, e.g., points, unlocked memes, etc.
 - [Notification codes](https://github.com/StatisticalReinforcementLearningLab/SARAv2/tree/master/phone_code/copy_these_files) 
 
 
